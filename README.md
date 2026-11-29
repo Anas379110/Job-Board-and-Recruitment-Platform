@@ -1,8 +1,7 @@
 # Job Board & Recruitment Platform
 **Full-Stack Job Board & Recruitment Platform** · Category: Full Stack (Full Stack)
 
-> This project is for a specific company/client — the source code is not published.
-> Private client work — the source code is not public.
+> The source code is not published in this repository.
 
 ## Project Overview
 An integrated jobs platform with employer and candidate portals.
