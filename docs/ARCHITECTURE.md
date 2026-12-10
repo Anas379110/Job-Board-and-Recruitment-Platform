@@ -4,7 +4,7 @@
 
 - **Web API (ASP.NET Core 8):** single Docker image serving the REST API, a landing page at `/` and a JSON index at `/api`. Minimal APIs organized by resource, role-based authorization enforced per endpoint.
 - **PostgreSQL (Neon, serverless):** users, jobs, applications. A generated `tsvector` column with a GIN index powers full-text search; composite unique constraint `(JobId, CandidateId)` prevents duplicate applications.
-- **Redis (Upstash):** 5-minute cache over the public job list, invalidated on any job write.
+- **Redis (Render Key Value):** 5-minute cache over the public job list, invalidated on any job write.
 - **Frontend (Vercel, in progress):** Next.js SSR with `JobPosting` structured data.
 
 ## Request flow
