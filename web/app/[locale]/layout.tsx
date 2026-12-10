@@ -19,10 +19,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
+    metadataBase: new URL("https://job-board-and-recruitment-platform-five.vercel.app"),
     title: t("title"),
     description: t("description"),
     alternates: {
-      languages: { ar: "/ar", en: "/en" },
+      canonical: `/${locale}`,
+      languages: { ar: "/ar", en: "/en", "x-default": "/ar" },
     },
   };
 }
