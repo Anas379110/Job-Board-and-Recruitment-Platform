@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "Job Board",
+    "tagline": "Find your next role"
+  },
+  "nav": {
+    "jobs": "Jobs",
+    "login": "Log in",
+    "register": "Sign up",
+    "logout": "Log out",
+    "employer": "Employer dashboard",
+    "applications": "My applications"
+  },
+  "home": {
+    "title": "Open positions",
+    "search": "Search title, company, keyword…",
+    "location": "Location",
+    "type": "Type",
+    "allTypes": "All types",
+    "apply": "View & apply",
+    "noJobs": "No jobs match your search.",
+    "posted": "Posted"
+  },
+  "types": {
+    "FullTime": "Full-time",
+    "PartTime": "Part-time",
+    "Contract": "Contract",
+    "Remote": "Remote"
+  },
+  "job": {
+    "back": "All jobs",
+    "salary": "Salary",
+    "requirements": "Requirements",
+    "apply": "Apply now",
+    "coverLetter": "Cover letter",
+    "coverLetterPh": "Introduce yourself briefly…",
+    "submit": "Submit application",
+    "applied": "Application submitted.",
+    "loginToApply": "Log in as a candidate to apply.",
+    "closed": "This position is closed.",
+    "company": "Company",
+    "location": "Location",
+    "type": "Type"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "role": "I am a",
+    "candidate": "Candidate",
+    "employer": "Employer",
+    "loginTitle": "Log in",
+    "registerTitle": "Create account",
+    "loginBtn": "Log in",
+    "registerBtn": "Sign up",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Need an account?",
+    "error": "Invalid credentials or data.",
+    "login": "Log in",
+    "register": "Sign up"
+  },
+  "employer": {
+    "title": "Employer dashboard",
+    "newJob": "Post a job",
+    "myJobs": "My jobs",
+    "applicants": "Applicants",
+    "close": "Close",
+    "closed": "Closed",
+    "open": "Open",
+    "titleField": "Job title",
+    "companyField": "Company",
+    "locationField": "Location",
+    "typeField": "Type",
+    "descField": "Description",
+    "reqField": "Requirements",
+    "salaryMin": "Salary min",
+    "salaryMax": "Salary max",
+    "create": "Publish",
+    "status": "Status",
+    "setStatus": "Update",
+    "candidate": "Candidate",
+    "coverLetter": "Cover letter",
+    "none": "No applicants yet."
+  },
+  "status": {
+    "Applied": "Applied",
+    "Reviewed": "Reviewed",
+    "Interview": "Interview",
+    "Offer": "Offer",
+    "Rejected": "Rejected"
+  },
+  "apps": {
+    "title": "My applications",
+    "none": "You have not applied to any jobs yet.",
+    "job": "Job",
+    "status": "Status",
+    "date": "Date"
+  }
+}

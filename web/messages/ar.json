@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "لوحة الوظائف",
+    "tagline": "اعثر على دورك القادم"
+  },
+  "nav": {
+    "jobs": "الوظائف",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "employer": "لوحة صاحب العمل",
+    "applications": "طلباتي"
+  },
+  "home": {
+    "title": "الوظائف المتاحة",
+    "search": "ابحث بالمسمى أو الشركة أو كلمة مفتاحية…",
+    "location": "الموقع",
+    "type": "النوع",
+    "allTypes": "كل الأنواع",
+    "apply": "عرض والتقديم",
+    "noJobs": "لا توجد وظائف مطابقة لبحثك.",
+    "posted": "نُشرت"
+  },
+  "types": {
+    "FullTime": "دوام كامل",
+    "PartTime": "دوام جزئي",
+    "Contract": "عقد",
+    "Remote": "عن بُعد"
+  },
+  "job": {
+    "back": "كل الوظائف",
+    "salary": "الراتب",
+    "requirements": "المتطلبات",
+    "apply": "قدّم الآن",
+    "coverLetter": "رسالة التقديم",
+    "coverLetterPh": "عرّف عن نفسك باختصار…",
+    "submit": "إرسال الطلب",
+    "applied": "تم إرسال طلبك.",
+    "loginToApply": "سجّل الدخول كمرشح للتقديم.",
+    "closed": "أُغلق هذا الشاغر.",
+    "company": "الشركة",
+    "location": "الموقع",
+    "type": "النوع"
+  },
+  "auth": {
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم الكامل",
+    "role": "أنا",
+    "candidate": "مرشح",
+    "employer": "صاحب عمل",
+    "loginTitle": "تسجيل الدخول",
+    "registerTitle": "إنشاء حساب",
+    "loginBtn": "دخول",
+    "registerBtn": "إنشاء الحساب",
+    "haveAccount": "لديك حساب؟",
+    "noAccount": "تحتاج حساباً؟",
+    "error": "بيانات غير صحيحة.",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب"
+  },
+  "employer": {
+    "title": "لوحة صاحب العمل",
+    "newJob": "انشر وظيفة",
+    "myJobs": "وظائفي",
+    "applicants": "المتقدمون",
+    "close": "إغلاق",
+    "closed": "مغلقة",
+    "open": "مفتوحة",
+    "titleField": "المسمى الوظيفي",
+    "companyField": "الشركة",
+    "locationField": "الموقع",
+    "typeField": "النوع",
+    "descField": "الوصف",
+    "reqField": "المتطلبات",
+    "salaryMin": "أدنى راتب",
+    "salaryMax": "أعلى راتب",
+    "create": "نشر",
+    "status": "الحالة",
+    "setStatus": "تحديث",
+    "candidate": "المرشح",
+    "coverLetter": "رسالة التقديم",
+    "none": "لا متقدمين بعد."
+  },
+  "status": {
+    "Applied": "قيد المراجعة",
+    "Reviewed": "تمت المراجعة",
+    "Interview": "مقابلة",
+    "Offer": "عرض",
+    "Rejected": "مرفوض"
+  },
+  "apps": {
+    "title": "طلباتي",
+    "none": "لم تتقدم لأي وظيفة بعد.",
+    "job": "الوظيفة",
+    "status": "الحالة",
+    "date": "التاريخ"
+  }
+}
