@@ -95,5 +95,9 @@
     "job": "Job",
     "status": "Status",
     "date": "Date"
+  },
+  "meta": {
+    "title": "Job Board | Find your next role",
+    "description": "A recruitment platform connecting employers and candidates: post openings, search with PostgreSQL full-text search, and track applications from one dashboard."
   }
 }

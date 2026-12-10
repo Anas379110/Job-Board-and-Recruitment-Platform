@@ -28,7 +28,7 @@ export default async function Home({
       <form className="flex flex-wrap gap-2 mb-6">
         <input name="q" defaultValue={sp.q} placeholder={t("search")} className="border rounded-md px-3 py-2 flex-1 min-w-56" />
         <input name="location" defaultValue={sp.location} placeholder={t("location")} className="border rounded-md px-3 py-2 w-40" />
-        <select name="type" defaultValue={sp.type ?? ""} className="border rounded-md px-3 py-2">
+        <select name="type" defaultValue={sp.type ?? ""} aria-label={t("allTypes")} className="border rounded-md px-3 py-2">
           <option value="">{t("allTypes")}</option>
           {["FullTime", "PartTime", "Contract", "Remote"].map((ty) => <option key={ty} value={ty}>{tt(ty)}</option>)}
         </select>
