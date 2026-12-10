@@ -22,7 +22,7 @@ builder.Services.AddDbContext<AppDb>(opt =>
         {
             var uri = new Uri(conn);
             var userInfo = uri.UserInfo.Split(':', 2);
-            conn = $"Host={uri.Host};Port={uri.Port};Database={uri.AbsolutePath.Trim('/')};Username={userInfo[0]};Password={userInfo[1]};SSL Mode=Require;Trust Server Certificate=true";
+            conn = $"Host={uri.Host};Port={(uri.Port > 0 ? uri.Port : 5432)};Database={uri.AbsolutePath.Trim('/')};Username={userInfo[0]};Password={userInfo[1]};SSL Mode=Require;Trust Server Certificate=true";
         }
         opt.UseNpgsql(conn);
     }
