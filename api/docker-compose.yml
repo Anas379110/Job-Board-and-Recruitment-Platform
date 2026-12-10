@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: Host=db;Database=jobboard;Username=postgres;Password=postgres
+      REDIS_URL: redis:6379
+      JWT_SECRET: change-me-to-a-long-random-secret-string!!
+      FRONTEND_ORIGIN: http://localhost:3000
+    depends_on:
+      - db
+      - redis
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: jobboard
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  redis:
+    image: redis:7-alpine
+volumes:
+  pgdata:
