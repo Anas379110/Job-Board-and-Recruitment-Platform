@@ -59,7 +59,7 @@ dotnet test
 
 ## Deployment
 
-The reference architecture targets AWS (ECS Fargate + RDS + S3 + CloudFront) and is documented in `docs/ARCHITECTURE.md`. The live deployment uses free-tier equivalents behind the same container boundary: Render (Docker API), Neon (serverless PostgreSQL), Upstash (Redis) and Vercel (frontend). The substitution and its reasoning are recorded in `docs/DECISIONS.md`.
+The reference architecture targets AWS (ECS Fargate + RDS + S3 + CloudFront) and is documented in `docs/ARCHITECTURE.md`. The live deployment uses free-tier equivalents behind the same container boundary: Render (Docker API), Neon (serverless PostgreSQL), Render Key Value (Redis) and Vercel (frontend). The substitution and its reasoning are recorded in `docs/DECISIONS.md`.
 
 ## API surface
 

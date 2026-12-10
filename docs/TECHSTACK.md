@@ -15,7 +15,7 @@
 ## Infrastructure
 - Docker (multi-stage build) + docker-compose for local development
 - GitHub Actions CI: restore, build, test, Docker image build
-- Deployment: Render (API) · Neon (PostgreSQL) · Upstash (Redis) · Vercel (frontend)
+- Deployment: Render (API) · Neon (PostgreSQL) · Render Key Value (Redis) · Vercel (frontend)
 - Reference architecture: AWS ECS Fargate + RDS + S3 + CloudFront (see ADR-02)
 
 ## Testing
