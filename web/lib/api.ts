@@ -21,8 +21,14 @@ async function req<T>(path: string, init?: RequestInit, token?: string): Promise
 }
 
 export const api = {
-  jobs: (q = "", location = "", type = "", page = 1) =>
-    req<JobList>(`/api/jobs?q=${encodeURIComponent(q)}&location=${encodeURIComponent(location)}&type=${encodeURIComponent(type)}&page=${page}`),
+  jobs: (q = "", location = "", type = "", page = 1) => {
+    const p = new URLSearchParams();
+    if (q) p.set("q", q);
+    if (location) p.set("location", location);
+    if (type) p.set("type", type); // empty string would fail enum binding (400)
+    p.set("page", String(page));
+    return req<JobList>(`/api/jobs?${p}`);
+  },
   job: (id: string) => req<Job>(`/api/jobs/${id}`),
   login: (email: string, password: string) => req<{ token: string; id: string; name: string; role: string }>("/api/auth/login", { method: "POST", body: JSON.stringify({ email, password }) }),
   register: (email: string, password: string, name: string, role: string) => req<{ token: string; id: string; name: string; role: string }>("/api/auth/register", { method: "POST", body: JSON.stringify({ email, password, name, role }) }),
