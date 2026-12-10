@@ -4,6 +4,8 @@ End-to-end job listing platform with employer and candidate portals.
 
 **Stack:** ASP.NET Core 8 · EF Core · PostgreSQL full-text search · Redis cache · JWT auth · Next.js (frontend) · Docker
 
+**Live:** [Web app](https://job-board-and-recruitment-platform-five.vercel.app) · [API](https://jobboard-api-cvqx.onrender.com)
+
 ## What it does
 
 - Public job board with full-text search, location/type filters and pagination
